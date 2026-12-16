@@ -25,6 +25,7 @@
 - Conversation with a local model; all chats are saved. The model answers in the language you write in.
 - **Files in chat** (📎, drag-and-drop or Ctrl+V): images, PDF, Word, Excel, TXT, CSV. Large documents are passed in parts relevant to your question.
 - **Photos in chat:** a vision model describes photos, scans and drawings; if the model cannot see images, the text on the image is recognized. “Edit in Pictures” button.
+- **🎞 Videos in chat** (mp4, mov, webm, mkv, avi): F Lab tells what happens in the video and what is said, with timestamps. Works offline.
 - **Voice:** 🎤 ask by voice, 🔊 read an answer aloud, “Read answers aloud”; **🎙 “Conversation”** — live voice dialogue: you speak, the model answers by voice and listens again.
 - **🎨 Picture and 🎬 Video right in chat** — “draw…”, “make a video…”.
 - **🧮 Calculation mode** — exact computations in Python with code, result and charts.
@@ -34,6 +35,7 @@
 - **Reasoning** — the model thinks before answering.
 - **🧪 “Plan → Check”** — the model makes a plan, answers and double-checks itself.
 - **🗜 “Compress chat” / “Memory capsule”** — a long conversation is condensed into a summary while recent messages stay as they are.
+- **A choice when conversation memory is too small** — instead of a confusing message you get buttons right in the chat: “Increase conversation memory”, “Use a lighter model”, “Keep only the needed tools”. The best option is marked, and the task is retried automatically.
 - **Private “Local only” mode** — no internet.
 - Copy buttons for text and code blocks.
 - Optional cloud models (the key is stored encrypted); for documents and files “Local only” is recommended.
@@ -42,6 +44,7 @@
 - Agents carry out tasks on the computer: browse folders, create and edit files, run commands, draw pictures, search the knowledge base. **Any action that changes something runs only after you click “Allow”**; an agent works only in the folders you allow. Stop button.
 - **11 built-in agents:** File assistant, Researcher (internet), Engineer: documents and calculations, Computer management, Programmer: .exe and .apk, Planner, Programmer, Reviewer and Tester, Calculation engineer, Security checker, Model trainer.
 - Your own agents (name, instructions, tools, folders), agent import and export (.flab). Files and voice input work with agents too.
+- **Each agent keeps its own chat** — switch between agents and come back, the conversation is still there. Agents understand videos too, and show clear messages instead of technical errors.
 - **🧩 Skills** — short instructions for the model; a matching skill is attached automatically for your task. 7 built-in skills, your own skills, import and export in the open SKILL.md format.
 - **🧠 Agent memory** — rules, preferences, successful solutions and corrected mistakes; a “🧠 Remember” button under answers.
 - **🛡 Secret check for text** — offline detection of leaked keys and passwords, dangerous commands, hidden instructions and personal data; can mask them.
@@ -51,6 +54,7 @@
 - List of installed programs; search, install, update and uninstall.
 - Leftovers of uninstalled programs — found items go to **quarantine** and can be restored.
 - Restore point, disk cleanup (shows freed space), startup apps and services.
+- **🛡 Safety checker** — a manual check of your PC for suspicious programs without an antivirus. It changes nothing by itself: suspicious files go to quarantine only after you confirm, nothing is deleted.
 - Every change requires confirmation; Windows system folders are protected. The same is available through the “Computer management” agent in plain words.
 
 ### 📄 Documents
@@ -88,6 +92,7 @@
 - **⚡ Performance:** automatic tuning for your computer and a speed measurement; answer acceleration is enabled only if the measurement shows a gain of at least 10%.
 - **🖧 Compute network:** combine several of your computers — a large model is spread across them on the local network (or over a VPN). Access only with an access key.
 - Automatic context sizing, out-of-memory protection (the model restarts with safe settings), unloading the model when idle.
+- **If the engine is missing** — a window with “Download and install now” (progress bar, then your action repeats automatically), “Open settings” and “Later”. If the download fails, you see the reason and a “Retry” button that resumes where it stopped.
 - One shared folder for all models.
 
 ### 🎒 Profession and 🎓 For teachers
@@ -194,6 +199,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - Разговор с локальной моделью; все чаты сохраняются. Отвечает на том языке, на котором вы пишете.
 - **Файлы в чате** (📎, перетаскиванием или Ctrl+V): картинки, PDF, Word, Excel, TXT, CSV. Большие документы передаются частями, подходящими к вопросу.
 - **Фото в чате:** модель со зрением описывает фото, сканы и чертежи; если модель не видит картинки — распознаётся текст на ней. Кнопка «Изменить в Картинках».
+- **🎞 Видео в чате** (mp4, mov, webm, mkv, avi): F Lab расскажет, что происходит в видео и что говорят, с отметками времени. Без интернета.
 - **Голос:** 🎤 сказать вопрос голосом, 🔊 прочитать ответ вслух, «Озвучивать ответы»; **🎙 «Разговор»** — живой голосовой диалог: вы говорите, модель отвечает голосом и снова слушает.
 - **🎨 Картинка и 🎬 Видео прямо в чате** — «нарисуй…», «сделай видео…».
 - **🧮 Режим расчётов** — точные вычисления на Python с кодом, результатом и графиками.
@@ -203,6 +209,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - **«Размышления»** — модель сначала думает, потом отвечает.
 - **🧪 «План → Проверка»** — модель составляет план, отвечает и перепроверяет себя.
 - **🗜 «Сжать чат» / «Капсула памяти»** — длинный разговор сворачивается в краткое содержание, последние сообщения остаются.
+- **Выбор, когда не хватает «памяти разговора»** — вместо непонятного сообщения прямо в чате появляются кнопки «Увеличить память разговора», «Взять модель полегче», «Оставить только нужные инструменты». Подходящий вариант отмечен, после нажатия задача повторяется сама.
 - **Приватный режим «Только локально»** — без интернета.
 - Копирование текста и блоков кода кнопкой «Копировать».
 - По желанию можно подключить облачные модели (ключ хранится зашифрованным); для документов и файлов рекомендуется «Только локально».
@@ -211,6 +218,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - Агенты сами выполняют задачи на компьютере: смотрят папки, создают и правят файлы, выполняют команды, рисуют картинки, ищут в базе знаний. **Любое действие, которое что-то меняет, выполняется только после вашего «Разрешить»**; агент работает только в разрешённых папках. Кнопка «Стоп».
 - **11 встроенных агентов:** Помощник по файлам, Исследователь (интернет), Инженер: документы и расчёты, Управление компьютером, Программист: .exe и .apk, Планировщик, Программист, Ревьюер и Тестировщик, Инженер-расчётчик, Проверщик безопасности, Тренер моделей.
 - Свои агенты (имя, инструкция, инструменты, папки), импорт и экспорт агентов (.flab). Агентам можно прикладывать файлы и говорить голосом.
+- **У каждого агента свой сохранённый чат** — можно переключаться между агентами и возвращаться, переписка на месте. Агенты тоже понимают видео и пишут понятные сообщения вместо технических ошибок.
 - **🧩 Навыки** — короткие инструкции для модели; подходящий навык подключается сам под вашу задачу. 7 встроенных навыков, свои навыки, импорт и экспорт в открытом формате SKILL.md.
 - **🧠 Память агентов** — правила, предпочтения, удачные решения и исправленные ошибки; кнопка «🧠 Запомнить» под ответом.
 - **🛡 Проверка текста на секреты** — офлайн ищет утечки ключей и паролей, опасные команды, скрытые инструкции и личные данные; умеет их скрыть.
@@ -220,6 +228,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - Список установленных программ, поиск, установка и обновление, удаление.
 - Поиск остатков удалённых программ — найденное переносится в **карантин**, можно восстановить.
 - Точка восстановления, очистка диска (с показом освобождённого места), автозагрузка и службы.
+- **🛡 Проверщик безопасности** — ручная проверка компьютера на подозрительные программы без антивируса. Сам ничего не меняет: подозрительное переносится в карантин только после вашего подтверждения, ничего не удаляется.
 - Каждое изменение — только после подтверждения; системные папки Windows защищены. То же доступно агенту «Управление компьютером» обычными словами.
 
 ### 📄 Документы
@@ -257,6 +266,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - **⚡ Производительность:** автонастройка под ваш компьютер и замер скорости; ускорение ответа включается, только если замер показал выигрыш не меньше 10 %.
 - **🖧 Сеть мощностей:** объедините несколько своих компьютеров — большая модель распределяется по ним в локальной сети (или через VPN). Подключение только по ключу доступа.
 - Автоматический подбор контекста, защита от нехватки видеопамяти (модель перезапускается с безопасными настройками), выгрузка модели при простое.
+- **Если движок не установлен** — окно с кнопками «Скачать и установить сейчас» (полоска прогресса, после установки действие повторяется само), «Открыть настройки» и «Позже». Если скачать не вышло, видна причина и кнопка «Повторить» — скачивание продолжится с места обрыва.
 - Одна общая папка для всех моделей.
 
 ### 🎒 Профессия и 🎓 Учителю
