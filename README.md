@@ -23,6 +23,7 @@
 
 ### 💬 Chat
 - Conversation with a local model; all chats are saved. The model answers in the language you write in.
+- **The model loads by itself:** when you send a message, the needed model loads into memory and the chat shows the loading progress. If no model is downloaded, the chat suggests which one to download; if loading fails, it offers a lighter model.
 - **Files in chat** (📎, drag-and-drop or Ctrl+V): images, PDF, Word, Excel, TXT, CSV. Large documents are passed in parts relevant to your question.
 - **Photos in chat:** a vision model describes photos, scans and drawings; if the model cannot see images, the text on the image is recognized. “Edit in Pictures” button.
 - **🎞 Videos in chat** (mp4, mov, webm, mkv, avi): F Lab tells what happens in the video and what is said, with timestamps. Works offline.
@@ -73,16 +74,16 @@
 
 ### 🖼 Pictures
 - **Create:** a picture from a description — in one click, with “✨ Improve prompt”, formats and settings. The picture and video module can be installed with one button.
-- **Edit photo:** a photo plus what to change in words; a brush can mark an area; before/after comparison. The original is not changed; the result is saved separately with an “AI-edited” mark.
-- **Upscale:** ×2 / ×4 with added detail, several files at once; “Photo” and “Drawings and anime” modes.
+- **Edit photo:** a photo plus what to change in words; a brush can mark an area; before/after comparison. The original is not changed; the result is saved separately with an “AI-edited” mark. With the “This is me or I have the person's consent” checkbox on, appearance can be changed (beard, moustache, hair, glasses, makeup, retouching, age); explicit edits, undressing, violence and gore are always blocked.
+- **Upscale:** ×2 / ×4 with added detail, several files at once; “Photo” and “Drawings and anime” modes. A choice of method: “With AI” or “Simple (no AI, fast)”; if the AI is not downloaded yet, a download card appears, and under the result you see which method was used.
 - **Gallery** of all created pictures.
 
 ### 🎬 Video
 - **Create:** short clips from a description or from a picture, landscape / portrait / square, 2–5 s long.
 - **✂️ Montage:** speech is turned into text; pauses, filler words and retakes are removed automatically; **edit by text** (strike out words and the matching video pieces are cut); best-moment detection and **9:16 reels** with face tracking; **subtitles** (simple, karaoke, big words) with subtitle translation; noise reduction, loudness leveling, music; **re-voicing** (including with your own voice and in another language); intro, outro, name plate, 16:9 and 9:16 covers; suggested inserts; **edits in plain words** (“remove pauses and make a reel”); saved styles; a “Sources” folder with automatic preparation. Publishing is always manual.
 - **🎞 Simple editor:** trim, join several clips, text over video, 16:9 / 9:16 / 1:1 formats. Works on any computer.
-- **🎭 Replace in video:** replace a face, a whole person, a car (whole, body, interior) or only an object's color. Only with the person's consent and rights to the video; the file gets a “made with AI” mark.
-- **Video upscale:** 720p → 1080p or 1080p → 4K with the original sound; can be paused and resumed.
+- **🎭 Replace in video:** replace a face, a whole person, a car (whole, body, interior) or only an object's color. Only with the person's consent and rights to the video; the file gets a “made with AI” mark. Downloading the needed files and add-ons shows progress for each file (MB, %, speed, time left) and an overall bar, with “Open folder” and “Retry”, and resumes after a break.
+- **Video upscale:** 720p → 1080p or 1080p → 4K with the original sound; can be paused and resumed. A choice of method: “With AI” or “Simple (no AI, fast)”; if the AI is not downloaded yet, a download card appears.
 - **My videos.**
 
 ### 📦 Models
@@ -197,6 +198,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 
 ### 💬 Чат
 - Разговор с локальной моделью; все чаты сохраняются. Отвечает на том языке, на котором вы пишете.
+- **Модель загружается сама:** при отправке сообщения нужная модель загружается в память, а в чате виден ход загрузки. Если модель не скачана, чат подскажет, какую скачать; если загрузить не удалось — предложит модель полегче.
 - **Файлы в чате** (📎, перетаскиванием или Ctrl+V): картинки, PDF, Word, Excel, TXT, CSV. Большие документы передаются частями, подходящими к вопросу.
 - **Фото в чате:** модель со зрением описывает фото, сканы и чертежи; если модель не видит картинки — распознаётся текст на ней. Кнопка «Изменить в Картинках».
 - **🎞 Видео в чате** (mp4, mov, webm, mkv, avi): F Lab расскажет, что происходит в видео и что говорят, с отметками времени. Без интернета.
@@ -247,16 +249,16 @@ Licenses of third-party components are listed in the app: “About” → “Com
 
 ### 🖼 Картинки
 - **Создать:** картинка по описанию на русском — в один клик, с кнопкой «✨ Улучшить промпт», форматами и настройками. Модуль картинок и видео можно установить одной кнопкой.
-- **Изменить фото:** фото + что изменить словами, кистью можно выделить область; сравнение «до / после». Исходное фото не меняется, результат сохраняется отдельно с отметкой «изменено ИИ».
-- **Улучшить качество:** увеличение ×2 / ×4 с дорисовкой деталей, сразу несколько файлов; режимы «Фото» и «Рисунки и аниме».
+- **Изменить фото:** фото + что изменить словами, кистью можно выделить область; сравнение «до / после». Исходное фото не меняется, результат сохраняется отдельно с отметкой «изменено ИИ». С включённой галочкой «Это я или есть согласие человека на фото» можно менять внешность (борода, усы, причёска, очки, макияж, ретушь, возраст); откровенные правки, раздевание, насилие и жестокость запрещены всегда.
+- **Улучшить качество:** увеличение ×2 / ×4 с дорисовкой деталей, сразу несколько файлов; режимы «Фото» и «Рисунки и аниме». Можно выбрать способ: «С помощью ИИ» или «Простое (без ИИ, быстро)»; если ИИ ещё не скачан, появляется карточка для скачивания, а под результатом написано, каким способом он сделан.
 - **Галерея** всех созданных картинок.
 
 ### 🎬 Видео
 - **Создать:** короткие ролики по описанию или из картинки, формат альбом / портрет / квадрат, длительность 2–5 с.
 - **✂️ Монтаж:** видео распознаётся в текст; паузы, слова-паразиты и дубли убираются сами; **монтаж по тексту** (вычёркиваете слова — вырезаются куски видео); поиск лучших моментов и **рилсы 9:16** со слежением за лицом; **субтитры** (простые, караоке, крупные слова), перевод субтитров; шумоподавление, выравнивание громкости, музыка; **переозвучка** (в том числе вашим голосом и на другом языке); заставка, концовка, плашка с именем, обложки 16:9 и 9:16; подбор вставок; **правки словами** («убери паузы и сделай рилс»); свои стили; папка «Исходники» с автоподготовкой. Публикация — только вручную.
 - **🎞 Простой редактор:** обрезка, склейка нескольких фрагментов, текст поверх видео, формат 16:9 / 9:16 / 1:1. Работает на любом компьютере.
-- **🎭 Замена в видео:** заменить лицо, человека целиком, машину (целиком, кузов, салон) или только цвет объекта. Только с согласия человека и при наличии прав на видео; в файл добавляется пометка «сделано с помощью ИИ».
-- **Улучшить качество видео:** 720p → 1080p или 1080p → 4K с исходным звуком; можно остановить и продолжить.
+- **🎭 Замена в видео:** заменить лицо, человека целиком, машину (целиком, кузов, салон) или только цвет объекта. Только с согласия человека и при наличии прав на видео; в файл добавляется пометка «сделано с помощью ИИ». При скачивании нужных файлов и дополнений виден ход загрузки каждого файла (МБ, %, скорость, оставшееся время) и общая полоска, есть «Открыть папку» и «Повторить», после обрыва скачивание продолжается.
+- **Улучшить качество видео:** 720p → 1080p или 1080p → 4K с исходным звуком; можно остановить и продолжить. Можно выбрать способ: «С помощью ИИ» или «Простое (без ИИ, быстро)»; если ИИ ещё не скачан, появляется карточка для скачивания.
 - **Мои видео.**
 
 ### 📦 Модели
