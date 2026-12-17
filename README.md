@@ -82,7 +82,7 @@
 - **Create:** short clips from a description or from a picture, landscape / portrait / square, 2–5 s long.
 - **✂️ Montage:** speech is turned into text; pauses, filler words and retakes are removed automatically; **edit by text** (strike out words and the matching video pieces are cut); best-moment detection and **9:16 reels** with face tracking; **subtitles** (simple, karaoke, big words) with subtitle translation; noise reduction, loudness leveling, music; **re-voicing** (including with your own voice and in another language); intro, outro, name plate, 16:9 and 9:16 covers; suggested inserts; **edits in plain words** (“remove pauses and make a reel”); saved styles; a “Sources” folder with automatic preparation. Publishing is always manual.
 - **🎞 Simple editor:** trim, join several clips, text over video, 16:9 / 9:16 / 1:1 formats. Works on any computer.
-- **🎭 Replace in video:** replace a face, a whole person, a car (whole, body, interior) or only an object's color. Only with the person's consent and rights to the video; the file gets a “made with AI” mark. Downloading the needed files and add-ons shows progress for each file (MB, %, speed, time left) and an overall bar, with “Open folder” and “Retry”, and resumes after a break.
+- **🎭 Replace in video:** replace a face, a whole person, a car (whole, body, interior) or only an object's color. **Click the person to replace** on the first frame (right-click means “not this one”) and check the selection before starting. Only with the person's consent or rights to the video (one checkbox); the file gets a “made with AI” mark. The file table says what each file is for; downloads start right away, show progress for each file (MB, %, speed, time left) and an overall bar, with “Open folder” buttons next to their folders and “Retry”, and resume after a break. If an add-on is missing a library, the table shows it and “🔧 Finish installing” installs it by itself.
 - **Video upscale:** 720p → 1080p or 1080p → 4K with the original sound; can be paused and resumed. A choice of method: “With AI” or “Simple (no AI, fast)”; if the AI is not downloaded yet, a download card appears.
 - **My videos.**
 
@@ -137,7 +137,7 @@ Graphics cards: NVIDIA, AMD Radeon and Intel Arc; without a graphics card models
 ## System requirements
 
 - Windows 10 / 11, 64-bit.
-- The program takes about 1–2 GB including its runtime components; the installer downloads a missing component itself.
+- The program takes about 1–2 GB including its runtime components; the installer downloads a missing component itself (if Python is not found, it sets up its own copy — no manual install needed).
 - Models are downloaded separately and take from hundreds of MB to tens of GB — “What can my PC handle” suggests what fits.
 - A graphics card is not required: without one everything runs on the processor, but more slowly.
 
@@ -257,7 +257,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 - **Создать:** короткие ролики по описанию или из картинки, формат альбом / портрет / квадрат, длительность 2–5 с.
 - **✂️ Монтаж:** видео распознаётся в текст; паузы, слова-паразиты и дубли убираются сами; **монтаж по тексту** (вычёркиваете слова — вырезаются куски видео); поиск лучших моментов и **рилсы 9:16** со слежением за лицом; **субтитры** (простые, караоке, крупные слова), перевод субтитров; шумоподавление, выравнивание громкости, музыка; **переозвучка** (в том числе вашим голосом и на другом языке); заставка, концовка, плашка с именем, обложки 16:9 и 9:16; подбор вставок; **правки словами** («убери паузы и сделай рилс»); свои стили; папка «Исходники» с автоподготовкой. Публикация — только вручную.
 - **🎞 Простой редактор:** обрезка, склейка нескольких фрагментов, текст поверх видео, формат 16:9 / 9:16 / 1:1. Работает на любом компьютере.
-- **🎭 Замена в видео:** заменить лицо, человека целиком, машину (целиком, кузов, салон) или только цвет объекта. Только с согласия человека и при наличии прав на видео; в файл добавляется пометка «сделано с помощью ИИ». При скачивании нужных файлов и дополнений виден ход загрузки каждого файла (МБ, %, скорость, оставшееся время) и общая полоска, есть «Открыть папку» и «Повторить», после обрыва скачивание продолжается.
+- **🎭 Замена в видео:** заменить лицо, человека целиком, машину (целиком, кузов, салон) или только цвет объекта. **Кликните по человеку, которого нужно заменить**, на первом кадре (правый клик — «не этот») и проверьте выделение до запуска. Только с согласия человека или при наличии прав на видео (одна галочка); в файл добавляется пометка «сделано с помощью ИИ». В таблице файлов написано, для чего нужен каждый файл; скачивание начинается сразу, виден ход загрузки каждого файла (МБ, %, скорость, оставшееся время) и общая полоска, кнопки «Открыть папку» стоят рядом со своими папками, есть «Повторить», после обрыва скачивание продолжается. Если дополнению не хватает библиотеки, это видно в таблице, а «🔧 Доустановить» поставит её само.
 - **Улучшить качество видео:** 720p → 1080p или 1080p → 4K с исходным звуком; можно остановить и продолжить. Можно выбрать способ: «С помощью ИИ» или «Простое (без ИИ, быстро)»; если ИИ ещё не скачан, появляется карточка для скачивания.
 - **Мои видео.**
 
@@ -314,7 +314,7 @@ Licenses of third-party components are listed in the app: “About” → “Com
 ## Системные требования
 
 - Windows 10 / 11, 64-разрядная.
-- Программа занимает около 1–2 ГБ вместе со служебными компонентами; если нужный компонент не найден, установщик скачает его сам.
+- Программа занимает около 1–2 ГБ вместе со служебными компонентами; если нужный компонент не найден, установщик скачает его сам (если нет Python, программа поставит свою копию — вручную ставить не нужно).
 - Модели скачиваются отдельно и занимают от сотен МБ до десятков ГБ — сколько места нужно, подскажет «Что потянет мой ПК».
 - Видеокарта не обязательна: без неё всё работает на процессоре, но медленнее.
 
